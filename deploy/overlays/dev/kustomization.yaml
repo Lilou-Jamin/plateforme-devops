@@ -3,6 +3,7 @@ kind: Kustomization
 namespace: dev
 resources:
 - ../../base
+- sealed-secret.yaml
 images:
 - name: api
   newName: ghcr.io/lilou-jamin/plateforme-devops
