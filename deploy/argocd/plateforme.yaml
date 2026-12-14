@@ -9,7 +9,7 @@ spec:
 
   source:
     repoURL: https://github.com/Lilou-Jamin/plateforme-devops
-    targetRevision: HEAD
+    targetRevision: main
     path: deploy/plateforme
 
   destination:
