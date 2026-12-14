@@ -7,4 +7,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/lilou-jamin/plateforme-devops
-  newTag: 85b8570e
+  newTag: 83444fc3
